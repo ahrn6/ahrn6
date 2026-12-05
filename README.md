@@ -15,7 +15,7 @@ ActivityPub（Iceshrimp）のセルフホスト運用やNostrなどの分散型�
   <a href="https://nostr.hirunohi.com" target="_blank">
     <img src="https://img.shields.io/badge/Nostr-ahrn6%40sns.hirunohi.com-8E30EB?style=for-the-badge&logo=lightning&logoColor=white" alt="Nostr" />
   </a>
-  <a href="https://bsky.app/profile/ahrn6.bsky.social" target="_blank">
+  <a href="https://bsky.app/profile/ahrn6.hirunohi.com" target="_blank">
     <img src="https://img.shields.io/badge/Bluesky-ahrn6-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky" />
   </a>
   <a href="https://github.com/ahrn6" target="_blank">
