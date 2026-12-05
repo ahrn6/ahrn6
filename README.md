@@ -1,19 +1,19 @@
 <div align="center">
 
-<!-- ヘッダーバナー（wave型グラデーション） -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,50:3a4d39,100:d4af37&height=180&section=header&text=ahrn6&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Self-Hosting%20%26%20Decentralized%20Protocols%20Lab&descAlignY=60&descSize=16" width="100%" />
-
-### Hi, I'm ahrn6 👋
+<!-- ヘッダーバナー（Typing SVG） -->
+<a href="https://github.com/ahrn6">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=D4AF37&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+ahrn6+%F0%9F%91%8B;Self-Hosting+%26+Decentralized+Protocols+Lab" alt="Typing SVG" />
+</a>
 
 ActivityPub（Iceshrimp）のセルフホスト運用やNostrなどの分散型プロトコル、個人用ナレッジ・自動化基盤の実験場です。
 
 <!-- アカウント・連絡先バッジ -->
 <p>
   <a href="https://oshiro.hirunohi.com/@ahrn6" target="_blank">
-    <img src="https://img.shields.io/badge/Iceshrimp-%40ahrn6%40oshiro.hirunohi.com-FF5A5F?style=for-the-badge" alt="Iceshrimp" />
+    <img src="https://img.shields.io/badge/Iceshrimp-%40ahrn6%40oshiro.hirunohi.com-FF5A5F?style=for-the-badge&logo=rocket&logoColor=white" alt="Iceshrimp" />
   </a>
   <a href="https://nostr.hirunohi.com" target="_blank">
-    <img src="https://img.shields.io/badge/Nostr-ahrn6%40sns.hirunohi.com-8E30EB?style=for-the-badge&logo=nostr&logoColor=white" alt="Nostr" />
+    <img src="https://img.shields.io/badge/Nostr-ahrn6%40sns.hirunohi.com-8E30EB?style=for-the-badge&logo=lightning&logoColor=white" alt="Nostr" />
   </a>
   <a href="https://bsky.app/profile/ahrn6.bsky.social" target="_blank">
     <img src="https://img.shields.io/badge/Bluesky-ahrn6-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky" />
@@ -30,7 +30,7 @@ ActivityPub（Iceshrimp）のセルフホスト運用やNostrなどの分散型�
 ### 🖥️ Server & Infrastructure
 
 <p>
-  <img src="https://img.shields.io/badge/Iceshrimp-Self_Hosted-E94E77?style=for-the-badge" alt="Iceshrimp" />
+  <img src="https://img.shields.io/badge/Iceshrimp-Self_Hosted-E94E77?style=for-the-badge&logo=rocket&logoColor=white" alt="Iceshrimp" />
   <img src="https://img.shields.io/badge/Linux-VPS_Admin-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Nginx-Web_Server-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
   <img src="https://img.shields.io/badge/Node.js-Runtime-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
@@ -44,7 +44,7 @@ ActivityPub（Iceshrimp）のセルフホスト運用やNostrなどの分散型�
 
 <p>
   <img src="https://img.shields.io/badge/Google_Apps_Script-Automation-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Apps Script" />
-  <img src="https://img.shields.io/badge/Slack-Webhook_Alerts-4A154B?style=for-the-badge&logo=slack&logoColor=white" alt="Slack" />
+  <img src="https://img.shields.io/badge/Slack-Webhook_Alerts-4A154B?style=for-the-badge&logo=zulip&logoColor=white" alt="Slack" />
   <img src="https://img.shields.io/badge/Discord-Alerts_%26_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   <img src="https://img.shields.io/badge/MCP-AI_Workflow-10A37F?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP" />
   <img src="https://img.shields.io/badge/Obsidian-PKM_Hub-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white" alt="Obsidian" />
@@ -62,7 +62,7 @@ ActivityPub（Iceshrimp）のセルフホスト運用やNostrなどの分散型�
   <img src="https://img.shields.io/badge/Termius-Mobile_SSH-00A88F?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="Termius" />
   <img src="https://img.shields.io/badge/Remote_Desktop-iPad_to_PC-0078D6?style=for-the-badge&logo=anydesk&logoColor=white" alt="Remote Desktop" />
   <img src="https://img.shields.io/badge/gogh-Focus_Companion-E07A5F?style=for-the-badge&logo=steam&logoColor=white" alt="gogh" />
-  <img src="https://img.shields.io/badge/Windows_11-Mini_PC-0078D6?style=for-the-badge&logo=windowsterminal&logoColor=white" alt="Windows 11" />
+  <img src="https://img.shields.io/badge/Windows_11-Mini_PC-0078D6?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="Windows 11" />
   <img src="https://img.shields.io/badge/Android-Google_Pixel-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android" />
   <img src="https://img.shields.io/badge/iPadOS-Tablet-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iPadOS" />
 </p>
